@@ -212,4 +212,4 @@ ___
 
 ---
 
-<h2 align="center">Над проектом работали <a href="https://github.com/yourProgrammist">yourProgrammist</a> и <a href="https://github.com/nurovAm">nurovAm</a> </h2>
+<p align="center">Над проектом работали <a href="https://github.com/yourProgrammist">yourProgrammist</a> и <a href="https://github.com/nurovAm">nurovAm</a> </p>
